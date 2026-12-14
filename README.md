@@ -1,5 +1,8 @@
 # Hiperspektral Hedef ve Anomali Tespiti (AVIRIS Cuprite / EnMAP / CRISM)
 
+[![tests](https://github.com/EmirhanSaral1903/hyperspectral-target-anomaly-detection/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/EmirhanSaral1903/hyperspectral-target-anomaly-detection/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Uzay ve hava tabanlı hiperspektral görüntüleme sistemlerinde (**AVIRIS**, **EnMAP**, **MRO/CRISM**) boyut indirgeme, uç bileşen (endmember) çıkarma, doğrusal spektral ayrıştırma (unmixing), hedef tespiti, anomali tespiti ve **USGS Spektral Kütüphanesi** ile mineralojik doğrulama süreçlerini tek bir modüler Python paketinde birleştiren uçtan uca analiz projesi.
 
 ---
