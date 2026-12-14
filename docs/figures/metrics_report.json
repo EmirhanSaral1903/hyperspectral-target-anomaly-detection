@@ -1,0 +1,174 @@
+{
+  "mode": "synthetic",
+  "sensor": "AVIRIS Cuprite (Synthetic Benchmark)",
+  "cube_shape": [
+    120,
+    120,
+    188
+  ],
+  "target_mineral": "Buddingtonite",
+  "preprocessing": {
+    "pca_cum_var": 0.9638258780743785,
+    "mnf_top5_snr": [
+      142.18948722611222,
+      93.20012789145754,
+      50.30126949989532,
+      45.16727711806301,
+      21.689079591602393
+    ]
+  },
+  "endmember_validation": {
+    "vca_mean_sam_deg": 2.4434293615839118,
+    "nfindr_mean_sam_deg": 3.1908636735812097,
+    "selected_method": "VCA",
+    "matches": [
+      {
+        "endmember_idx": 0,
+        "mineral": "Calcite",
+        "confident_match": true,
+        "group": "Carbonate",
+        "sam_deg": 0.383,
+        "pearson_r": 0.999,
+        "sid": 5.2e-05,
+        "cr_swir_r": 0.9985
+      },
+      {
+        "endmember_idx": 1,
+        "mineral": "Montmorillonite",
+        "confident_match": false,
+        "group": "Phyllosilicate (Smectite)",
+        "sam_deg": 15.862,
+        "pearson_r": -0.1926,
+        "sid": 0.084103,
+        "cr_swir_r": 0.35
+      },
+      {
+        "endmember_idx": 2,
+        "mineral": "Jarosite",
+        "confident_match": true,
+        "group": "Sulfate (Fe-bearing)",
+        "sam_deg": 1.063,
+        "pearson_r": 0.9982,
+        "sid": 0.000581,
+        "cr_swir_r": 0.9897
+      },
+      {
+        "endmember_idx": 3,
+        "mineral": "Muscovite",
+        "confident_match": true,
+        "group": "Phyllosilicate (Mica)",
+        "sam_deg": 0.291,
+        "pearson_r": 0.9996,
+        "sid": 3.1e-05,
+        "cr_swir_r": 0.9987
+      },
+      {
+        "endmember_idx": 4,
+        "mineral": "Alunite",
+        "confident_match": true,
+        "group": "Sulfate",
+        "sam_deg": 0.34,
+        "pearson_r": 0.9997,
+        "sid": 4.1e-05,
+        "cr_swir_r": 0.9991
+      },
+      {
+        "endmember_idx": 5,
+        "mineral": "Chalcedony",
+        "confident_match": true,
+        "group": "Silicate (Hydrated Silica)",
+        "sam_deg": 0.368,
+        "pearson_r": 0.9984,
+        "sid": 4.8e-05,
+        "cr_swir_r": 0.9959
+      },
+      {
+        "endmember_idx": 6,
+        "mineral": "Kaolinite",
+        "confident_match": true,
+        "group": "Phyllosilicate (Clay)",
+        "sam_deg": 0.333,
+        "pearson_r": 0.9994,
+        "sid": 4.1e-05,
+        "cr_swir_r": 0.9976
+      },
+      {
+        "endmember_idx": 7,
+        "mineral": "Buddingtonite",
+        "confident_match": true,
+        "group": "Tectosilicate (Ammonium Feldspar)",
+        "sam_deg": 0.909,
+        "pearson_r": 0.9961,
+        "sid": 0.000303,
+        "cr_swir_r": 0.9957
+      }
+    ]
+  },
+  "unmixing": {
+    "fcls_reconstruction_rmse": 0.009832540064105298,
+    "ground_truth_abundance_rmse": 0.08576177010988514
+  },
+  "cfar_rx_theoretical_thresholds": {
+    "pfa_0.05": 220.99,
+    "pfa_0.01": 236.03,
+    "pfa_0.005": 241.69
+  },
+  "cfar_local_rx_theoretical_thresholds": {
+    "dof": 10,
+    "pfa_0.05": 18.31,
+    "pfa_0.01": 23.21,
+    "pfa_0.005": 25.19
+  },
+  "target_detection_metrics": {
+    "SMF (AMF)": {
+      "auc": 0.98634,
+      "pd_at_pfa": {
+        "0.05": 0.9474,
+        "0.01": 0.8882,
+        "0.005": 0.875
+      }
+    },
+    "ACE (ASD/CFAR)": {
+      "auc": 0.9862,
+      "pd_at_pfa": {
+        "0.05": 0.9474,
+        "0.01": 0.8882,
+        "0.005": 0.875
+      }
+    },
+    "CEM (MVDR)": {
+      "auc": 0.98895,
+      "pd_at_pfa": {
+        "0.05": 0.9605,
+        "0.01": 0.9079,
+        "0.005": 0.875
+      }
+    },
+    "SAM (Cosine)": {
+      "auc": 0.91806,
+      "pd_at_pfa": {
+        "0.05": 0.7961,
+        "0.01": 0.75,
+        "0.005": 0.7434
+      }
+    }
+  },
+  "anomaly_detection_metrics": {
+    "Global RX": {
+      "auc": 1.0,
+      "pd_at_pfa": {
+        "0.05": 1.0,
+        "0.01": 1.0,
+        "0.005": 1.0
+      }
+    },
+    "Local RX (CA-CFAR)": {
+      "auc": 1.0,
+      "pd_at_pfa": {
+        "0.05": 1.0,
+        "0.01": 1.0,
+        "0.005": 1.0
+      }
+    }
+  }
+}

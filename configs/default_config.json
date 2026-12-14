@@ -1,0 +1,38 @@
+{
+  "mode": "synthetic",
+  "seed": 42,
+  "synthetic": {
+    "height": 120,
+    "width": 120,
+    "snr_db": 35.0,
+    "target_mineral": "Buddingtonite",
+    "anomaly_mineral": "Jarosite",
+    "target_variability": 0.03,
+    "target_shift_nm": 4.0
+  },
+  "preprocessing": {
+    "remove_water_vapor_bands": true,
+    "mnf_components": 12,
+    "pca_components": 12,
+    "denoise_with_mnf": true
+  },
+  "unmixing": {
+    "num_endmembers": 8,
+    "method": "both",
+    "fcls_max_iter": 400,
+    "fcls_tol": 1e-06
+  },
+  "detection": {
+    "reg_alpha": 0.0001,
+    "local_rx_inner_window": 5,
+    "local_rx_outer_window": 15,
+    "local_rx_pca_components": 10,
+    "local_rx_reg_alpha": 0.01,
+    "cfar_pfa": [
+      0.05,
+      0.01,
+      0.005
+    ]
+  },
+  "output_dir": "outputs"
+}
