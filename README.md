@@ -142,6 +142,7 @@ python scripts/run_pipeline.py --mode enmap --input data/raw/enmap/<URUN>-SPECTR
 
 ```text
 hyperspectral-target-anomaly-detection/
+├── LICENSE
 ├── README.md
 ├── pyproject.toml
 ├── requirements.txt
@@ -178,3 +179,9 @@ hyperspectral-target-anomaly-detection/
 - Reed, I. S., & Yu, X. (1990). *Adaptive multiple-band CFAR detection of an optical pattern with unknown spectral distribution.* IEEE ASSP, 38(10), 1760–1770.
 - Viviano-Beck, C. E., et al. (2014). *Revised CRISM spectral parameters and summary products based on the currently detected mineral diversity on Mars.* JGR: Planets, 119(6), 1403–1431.
 - Winter, M. E. (1999). *N-FINDR: An algorithm for fast autonomous spectral end-member determination in hyperspectral data.* Proc. SPIE 3753, 266–275.
+
+---
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
