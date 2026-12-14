@@ -7,7 +7,7 @@ name = "hsi-detection"
 version = "1.0.0"
 description = "Hyperspectral Target & Anomaly Detection, Unmixing, and USGS Mineral Validation (AVIRIS Cuprite / EnMAP / CRISM)"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.24.0",
     "scipy>=1.10.0",
